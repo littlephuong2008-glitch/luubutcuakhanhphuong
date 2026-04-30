@@ -1,0 +1,125 @@
+.admin-container {
+    padding: 40px 20px;
+    background-color: #fdfaf7;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .admin-title {
+    text-align: center;
+    color: #a85f6e;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+  }
+  
+  .admin-list {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  /* Card danh sách ngoài */
+  .note-summary-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    transition: 0.2s;
+  }
+  
+  .note-summary-card:hover {
+    border-color: #a85f6e;
+    box-shadow: 0 5px 15px rgba(168, 95, 110, 0.1);
+  }
+  
+  .sender-name {
+    display: block;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #4a3735;
+  }
+  
+  .send-date {
+    font-size: 0.85rem;
+    color: #999;
+  }
+  
+  .view-btn {
+    background: #a85f6e;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  
+  /* MODAL FULLSCREEN */
+  .fullscreen-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    backdrop-filter: blur(4px);
+  }
+  
+  .modal-content-wrapper {
+    background: white;
+    width: 95%;
+    max-width: 500px; /* Độ rộng tối đa để vừa mắt người đọc */
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .modal-top-bar {
+    padding: 15px 20px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .modal-top-bar h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: #a85f6e;
+  }
+  
+  .close-modal-x {
+    background: #eee;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #666;
+  }
+  
+  /* Khu vực hiển thị NoteCanvas */
+  .canvas-display-container {
+    width: 100%;
+    aspect-ratio: 4/5; /* Giữ đúng tỷ lệ như lúc gửi */
+    background: white;
+    overflow: visible !important;
+  }
+  
+  /* Đảm bảo NoteCanvas bên trong không bị giới hạn */
+  .canvas-display-container > div {
+    width: 100% !important;
+    height: 100% !important;
+    overflow: visible !important;
+  }

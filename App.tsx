@@ -7,18 +7,18 @@ import {
 import { clsx, type ClassValue } from 'clsx';
 import { twMerge } from 'tailwind-merge';
 
-import { rtdb } from './lib/firebase';
+import { rtdb } from './firebase';
 import { ref, push } from 'firebase/database';
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-import Guestbook, { NoteEntry, SignatureItem, PhotoItem, StickerItem } from './pages/Guestbook';
-import Admin from './pages/Admin';
-import NoteCanvas from './pages/guestbook/NoteCanvas';
-import SignaturePad from './pages/guestbook/SignaturePad';
-import DecorToolbar from './pages/guestbook/DecorToolbar';
+import Guestbook, { NoteEntry, SignatureItem, PhotoItem, StickerItem } from './Guestbook';
+import Admin from './Admin';
+import NoteCanvas from './NoteCanvas';
+import SignaturePad from './SignaturePad';
+import DecorToolbar from './DecorToolbar';
 
 const PLAYLIST = [
   {
